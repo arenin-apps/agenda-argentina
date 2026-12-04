@@ -3859,6 +3859,21 @@
     "source": "Events List"
   },
   {
+    "title": "Jauja + Introduction",
+    "type": "unico",
+    "date": "2026-12-06",
+    "endDate": null,
+    "dateLabel": "DOMINGO, 6 DE DICIEMBRE 2026 - 16:30",
+    "venue": "ICA",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "Consultar web",
+    "link": "https://www.ica.art/films/nfts-sublime-encounter-jauja",
+    "description": "Proyección de la película 'Jauja', descrita como un western de época patagónico, ambientado en Argentina y con fuerte vinculación cultural y temática con el país.",
+    "category": "Cine",
+    "source": "Ica Art Films"
+  },
+  {
     "title": "ALAF Christmas Carol Service: A Night to Remember",
     "type": "unico",
     "date": "2026-12-08",
@@ -3932,6 +3947,21 @@
     "description": "Cuentos en español e inglés para niños y niñas de todas las edades, en la biblioteca de Harpenden, Hertfordshire. Para consultas, escribir a los organizadores.",
     "category": "Comunidad",
     "source": "Argentine Embassy in the UK"
+  },
+  {
+    "title": "BAR TRASH presents ACCIÓN MUTANTE (1993)",
+    "type": "unico",
+    "date": "2026-12-13",
+    "endDate": null,
+    "dateLabel": "DOMINGO, 13 DE DICIEMBRE 2026",
+    "venue": "Picture House",
+    "city": "Reino Unido",
+    "region": "Reino Unido",
+    "price": "Consultar en web",
+    "link": "https://www.picturehouses.com/whats-on",
+    "description": "Proyección de la película de culto Acción Mutante (1993) del director español Álex de la Iglesia, la cual cuenta con la participación protagónica de los reconocidos actores argentinos Federico Luppi y Jimmy González.",
+    "category": "Cine",
+    "source": "Picture House"
   },
   {
     "title": "The Romano Viazzani Ensemble: London Tango at Christmas",
