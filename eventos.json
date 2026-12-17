@@ -4322,5 +4322,20 @@
     "description": "Concierto de la reconocida banda argentina de cumbia villera Los Pibes Chorros en Londres.",
     "category": "Música",
     "source": "Events List"
+  },
+  {
+    "title": "Milo J",
+    "type": "unico",
+    "date": "2027-06-17",
+    "endDate": null,
+    "dateLabel": "MIÉRCOLES, 17 DE JUNIO 2027 - 19:00",
+    "venue": "O2 Shepherd’s Bush Empire",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "Consultar web",
+    "link": "https://myticket.co.uk/artists/milo-j",
+    "description": "Concierto del joven artista argentino Milo J en Londres.",
+    "category": "Música",
+    "source": "Como No"
   }
 ]
