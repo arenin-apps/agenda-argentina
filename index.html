@@ -35,13 +35,18 @@
     const MODO_TANGO = new URLSearchParams(location.search).get('seccion') === 'tango';
 
     const categories = MODO_TANGO
-      ? ['Todos', 'Clases y talleres', 'Milongas y prácticas', 'Espectáculos y música']
+      ? ['Todos', 'Milongas y prácticas', 'Clases y talleres']
       : ['Todos', 'Artes Plásticas', 'Cine', 'Música', 'Teatro', 'Deportes', 'TV y Streaming', 'Comunidad', 'Workshops'];
 
+    // A la sección de tango van las milongas, prácticas y clases. Los
+    // espectáculos de teatro (Sadler's Wells y similares), conciertos, cine y
+    // TV de tango se quedan en la agenda general.
     function esTango(evt) {
       if (((evt.category || '').toLowerCase()).includes('streaming')) return false;
-      if (/\btango|milonga|practilonga/i.test(evt.title || '')) return true;
-      return evt.category === 'Workshops' && /\btango\b/i.test(evt.description || '');
+      const titulo = evt.title || '';
+      if (!/\btango|milonga|practilonga/i.test(titulo + ' ' + (evt.description || ''))) return false;
+      if (evt.category === 'Workshops') return true;
+      return /milonga|practilonga|practica|práctica|\bclass|\bclase|course|curso|workshop|taller|lesson|beginner|pop-?up tango/i.test(titulo);
     }
 
     // Un mismo evento puede ser clase y milonga a la vez.
@@ -51,8 +56,25 @@
       const grupos = [];
       if (/milonga|practica|práctica|practilonga|social/i.test(titulo) || /milonga|y social|encuentro social/i.test(texto)) grupos.push('Milongas y prácticas');
       if (/class|clase|course|curso|workshop|taller|beginner|principiante|lesson/i.test(texto)) grupos.push('Clases y talleres');
-      if (!grupos.length) grupos.push(evt.category === 'Workshops' ? 'Clases y talleres' : 'Espectáculos y música');
+      if (!grupos.length) grupos.push(evt.category === 'Workshops' ? 'Clases y talleres' : 'Milongas y prácticas');
       return grupos;
+    }
+
+    function ciudadDe(evt) {
+      const c = String(evt.city || '').trim();
+      if (!c) return 'Otras';
+      return /^london$/i.test(c) ? 'Londres' : c;
+    }
+
+    // Sección de tango: agrupada por ciudad (Londres primero) y por fecha.
+    function ordenarPorCiudad(a, b) {
+      const ca = ciudadDe(a), cb = ciudadDe(b);
+      if (ca !== cb) {
+        if (ca === 'Londres') return -1;
+        if (cb === 'Londres') return 1;
+        return ca.localeCompare(cb, 'es');
+      }
+      return String(a.date).localeCompare(String(b.date));
     }
 
     // Convierte una fecha ISO a una etiqueta legible si el evento no
@@ -245,6 +267,8 @@
         const matchesSearch = q === '' ||
           (evt.title || '').toLowerCase().includes(q) ||
           (evt.venue || '').toLowerCase().includes(q) ||
+          (evt.city || '').toLowerCase().includes(q) ||
+          ciudadDe(evt).toLowerCase().includes(q) ||
           (evt.description || '').toLowerCase().includes(q);
 
         return matchesCategory && matchesSearch;
@@ -264,7 +288,7 @@
                     {MODO_TANGO ? 'Tango en UK' : 'Argentina en UK'}
                   </h1>
                   <p className="text-[11px] sm:text-xs text-slate-400 truncate">
-                    {MODO_TANGO ? 'Milongas, clases y espectáculos' : 'Agenda cultural, social y deportiva'}
+                    {MODO_TANGO ? 'Milongas y clases en el Reino Unido' : 'Agenda cultural, social y deportiva'}
                   </p>
                 </div>
               </div>
@@ -293,7 +317,7 @@
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Buscar por artista, lugar..."
+                    placeholder={MODO_TANGO ? 'Buscar por ciudad o lugar...' : 'Buscar por artista, lugar...'}
                     className="block w-full pl-9 pr-3 py-2.5 bg-slate-950 border border-slate-800 rounded-xl focus:ring-2 focus:ring-sky-500 focus:border-transparent text-slate-100 placeholder-slate-500 text-sm"
                   />
                 </div>
@@ -347,7 +371,7 @@
                   <p className="text-slate-400 font-medium">No se encontraron eventos con estos filtros.</p>
                 </div>
               ) : (
-                [...filteredEvents].sort((a, b) => Number(isStreamingEvt(a)) - Number(isStreamingEvt(b))).map((evt, idx) => {
+                [...filteredEvents].sort(MODO_TANGO ? ordenarPorCiudad : (a, b) => Number(isStreamingEvt(a)) - Number(isStreamingEvt(b))).map((evt, idx, lista) => {
                   const venueText = (evt.venue || '').toLowerCase();
                   const cityText = (evt.city || '').toLowerCase();
                   const isVirtual = (evt.category || '').toLowerCase().includes('tv') ||
@@ -444,7 +468,21 @@
                     </div>
                   );
 
-                  return card;
+                  if (!MODO_TANGO) return card;
+
+                  const ciudad = ciudadDe(evt);
+                  return (
+                    <React.Fragment key={`${evt.title}-${evt.date}-${idx}`}>
+                      {(idx === 0 || ciudadDe(lista[idx - 1]) !== ciudad) && (
+                        <h2 className="flex items-center gap-2 pt-4 text-xl font-extrabold text-white">
+                          <MapPin className="h-5 w-5 text-rose-500" />
+                          {ciudad}
+                          <span className="text-sm font-semibold text-slate-500">({lista.filter((e) => ciudadDe(e) === ciudad).length})</span>
+                        </h2>
+                      )}
+                      {card}
+                    </React.Fragment>
+                  );
                 })
               )}
             </div>
