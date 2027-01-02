@@ -249,9 +249,45 @@ function esMismaEmisionTV(e, c) {
   )
 }
 
+// --- Exclusiones y eventos propios --------------------------------------
+// Lo que está en estas listas no vuelve a entrar a la agenda aunque el
+// rastreador o TMDB lo encuentren de nuevo (se compara sin tildes).
+const TITULOS_EXCLUIDOS = [
+  "frida", // muestra de Frida Kahlo: artista mexicana
+  "la dama de hierro" // película británica sobre Margaret Thatcher
+];
+// Fichas erróneas en Events List: repiten en Liverpool la función de Lancaster
+const LINKS_EXCLUIDOS = ["eventslist.co.uk/liverpool/events/vincent-simone-tango-passions"];
+
+function estaExcluido(evt) {
+  const titulo = " " + normalizeText(evt.title) + " ";
+  if (TITULOS_EXCLUIDOS.some((t) => titulo.includes(" " + normalizeText(t) + " "))) return true;
+  const link = (evt.link || "").toLowerCase();
+  return LINKS_EXCLUIDOS.some((l) => link.includes(l));
+}
+
+// Eventos que organizamos (salen destacados): mandan sobre cualquier copia
+// de otra fuente. Misma fecha, misma ciudad y dos palabras del título en común.
+function esPropio(evt) {
+  return /arenin|sergius/.test((evt.source || "").toLowerCase());
+}
+
+const PALABRAS_GENERICAS = ["londres", "london", "dublin", "los", "las", "the", "con", "del", "for", "and", "show", "tour", "live", "2026", "2027", "2028"];
+
+function esCopiaDeEventoPropio(e, c) {
+  if (!esPropio(e) && !esPropio(c)) return false;
+  if (e.date !== c.date) return false;
+  const ciudad = (x) => normalizeText(x.city).replace("londres", "london");
+  if (ciudad(e) !== ciudad(c)) return false;
+  const claves = (x) => palabrasClave(x.title).filter((w) => !PALABRAS_GENERICAS.includes(w));
+  const deC = new Set(claves(c));
+  return new Set(claves(e).filter((w) => deC.has(w))).size >= 2;
+}
+
 // Primero la comparación exacta de siempre; si no encuentra nada, la suave.
 function findDuplicate(existing, candidate) {
   return (
+    existing.find((e) => esCopiaDeEventoPropio(e, candidate)) ||
     findDuplicateExacto(existing, candidate) ||
     existing.find((e) => esMismoEventoSuave(e, candidate)) ||
     existing.find((e) => esMismaEmisionTV(e, candidate))
@@ -299,18 +335,24 @@ function findDuplicateExacto(existing, candidate) {
 // nueva extracción sí la trae, se completa — sin pisar la fecha de
 // apertura original ("date") que ya estaba guardada.
 function mergeAndSave(existingEvents, newEvents) {
-  const result = existingEvents.filter(isValidEvent);
+  const result = existingEvents.filter(isValidEvent).filter((e) => !estaExcluido(e));
   let addedCount = 0;
   let seasonUpdatedCount = 0;
 
   newEvents.forEach((evt) => {
-    if (!isValidEvent(evt)) return;
+    if (!isValidEvent(evt) || estaExcluido(evt)) return;
 
     const dup = findDuplicate(result, evt);
 
     if (!dup) {
       result.push(evt);
       addedCount++;
+      return;
+    }
+
+    // Si llega nuestra versión y había una copia de otra fuente, la reemplaza
+    if (esPropio(evt) && !esPropio(dup) && esCopiaDeEventoPropio(dup, evt)) {
+      result[result.indexOf(dup)] = evt;
       return;
     }
 
