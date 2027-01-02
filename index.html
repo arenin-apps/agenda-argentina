@@ -87,7 +87,7 @@
         <div key={key} className="border rounded-2xl p-5 sm:p-6 shadow-xl bg-slate-900 border-rose-500/30">
           <div className="flex flex-col space-y-3">
             <div>
-              <span className="bg-rose-500/10 text-rose-300 border border-rose-500/20 px-2.5 py-0.5 rounded-md font-bold uppercase tracking-wider text-[10px]">Milonga fija</span>
+              <span className="bg-rose-500/10 text-rose-300 border border-rose-500/20 px-2.5 py-0.5 rounded-md font-bold uppercase tracking-wider text-[10px]">{m.etiqueta || 'Milonga fija'}</span>
             </div>
             <h3 className="text-lg font-extrabold text-white leading-snug">
               <a href={m.link} target="_blank" rel="noopener noreferrer" className="hover:underline">{m.title}</a>
@@ -394,7 +394,7 @@
               <div className="mt-4 pt-4 border-t border-slate-800/60 flex justify-between items-center text-xs text-slate-400">
                 <span>
                   {MODO_TANGO ? (
-                    <React.Fragment><strong className="text-sky-400">{fijasFiltradas.length}</strong> milongas fijas y <strong className="text-sky-400">{filteredEvents.length}</strong> fechas próximas</React.Fragment>
+                    <React.Fragment><strong className="text-sky-400">{fijasFiltradas.length}</strong> milongas y clases fijas, y <strong className="text-sky-400">{filteredEvents.length}</strong> fechas próximas</React.Fragment>
                   ) : (
                     <React.Fragment>Mostrando <strong className="text-sky-400">{filteredEvents.length}</strong> eventos</React.Fragment>
                   )}
@@ -416,7 +416,7 @@
 
             <div className="space-y-4">
               {MODO_TANGO && (
-                <p className="text-xs text-slate-500">Las milongas fijas se verificaron el 2 de enero de 2027. Confirmá con el organizador antes de ir.</p>
+                <p className="text-xs text-slate-500">Los datos fijos se verificaron el 2 de enero de 2027. Confirmá con el organizador antes de ir.</p>
               )}
               {!isLoading && !loadError && listado.length === 0 ? (
                 <div className="text-center py-16 bg-slate-900/40 rounded-2xl border border-dashed border-slate-800">

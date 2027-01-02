@@ -93,5 +93,162 @@
     "nota": "Próxima: domingo 3 de enero.",
     "notaHasta": "2027-01-03",
     "verificado": "2027-01-02"
+  },
+  {
+    "title": "Clase y práctica de los miércoles (Corrientes)",
+    "city": "Londres",
+    "orden": 3,
+    "frecuencia": "Todos los miércoles",
+    "horario": "19:00 a 22:30",
+    "venue": "Mazenod Social Club",
+    "direccion": "Mazenod Avenue, London NW6 4LS",
+    "link": "https://corrientessocialclub.co.uk/whats-on/",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02",
+    "etiqueta": "Clase fija"
+  },
+  {
+    "title": "Negracha Kingston",
+    "city": "Londres",
+    "orden": 5.5,
+    "frecuencia": "Todos los viernes",
+    "horario": "Consultá el horario con el organizador",
+    "venue": "Kingston Workmen's Club",
+    "direccion": "Kingston upon Thames",
+    "link": "https://www.facebook.com/groups/17860360806",
+    "nota": "Vuelve el viernes 8 de enero.",
+    "notaHasta": "2027-01-08",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga de Tango178",
+    "city": "Londres",
+    "orden": 7.5,
+    "frecuencia": "Todos los domingos",
+    "horario": "Clases desde las 16:30, milonga de 18:30 a 22:30",
+    "venue": "The New Cross House",
+    "direccion": "316 New Cross Road, London SE14 6AF",
+    "precio": "£13 la milonga, £18 con clase",
+    "link": "https://www.londontangoclasses.co.uk/sunday-weekly-milonga",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga de CamTango",
+    "city": "Cambridge",
+    "orden": 2,
+    "frecuencia": "Todos los martes",
+    "horario": "19:30 a 23:00",
+    "venue": "St Paul's Centre",
+    "direccion": "Hills Road, Cambridge CB2 1JP",
+    "precio": "£12 (£10 sin empleo, £8 estudiantes)",
+    "link": "https://www.facebook.com/events/1928516511647602/",
+    "nota": "Anunciada todos los martes hasta enero; confirmá antes de ir.",
+    "notaHasta": "2027-01-31",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Cambalache Milonga",
+    "city": "Sheffield",
+    "orden": 6,
+    "frecuencia": "Primer sábado de cada mes",
+    "horario": "18:30 a 22:30",
+    "venue": "Cambalache",
+    "direccion": "2 Bannerdale Road, Sheffield S7 2DL",
+    "link": "https://www.facebook.com/events/1681733780165786/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga Meta Fierro (Tango in the Peaks)",
+    "city": "Sheffield",
+    "orden": 6.5,
+    "frecuencia": "Segundo sábado de cada mes",
+    "horario": "18:00 a 23:00",
+    "venue": "Croft House",
+    "direccion": "29 Garden Street, Sheffield S1",
+    "precio": "£10 la milonga, £15 con clase",
+    "link": "https://www.facebook.com/events/1163281293290499/",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "La Boca: clase y milonga",
+    "city": "Bournemouth",
+    "orden": 6,
+    "frecuencia": "Primer sábado de cada mes",
+    "horario": "15:00 a 18:00",
+    "venue": "West Cliff Baptist Church",
+    "direccion": "Poole Road, Bournemouth BH4 9DX",
+    "precio": "£15",
+    "link": "https://www.facebook.com/events/1647474389871511/",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "La Milonga Ideal (Tango Warwick)",
+    "city": "Warwick",
+    "orden": 5,
+    "frecuencia": "Primer viernes de cada mes (a veces cambia de día y sede)",
+    "horario": "Consultá el horario con el organizador",
+    "venue": "Warwick Space",
+    "direccion": "71 Coten End, Warwick CV34 4NU",
+    "link": "https://tangowarwick.org/milongas",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga Clásica (Twentyfirstcentury Tango)",
+    "city": "Knutsford",
+    "orden": 6,
+    "frecuencia": "Segundo sábado de cada mes",
+    "horario": "19:00 a 23:00",
+    "venue": "High Legh Village Hall",
+    "direccion": "West Lane, High Legh, Knutsford WA16 6LR",
+    "precio": "£12",
+    "link": "https://www.facebook.com/events/1882215833022378/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Bailemos Milonga",
+    "city": "Scunthorpe",
+    "orden": 5,
+    "frecuencia": "Una vez por mes",
+    "horario": "Clase a las 19:00, milonga hasta las 00:00",
+    "venue": "Scawby Village Hall",
+    "direccion": "Scawby, Scunthorpe",
+    "precio": "£10 la milonga, £15 con clase",
+    "link": "https://www.facebook.com/events/1586072440017559/",
+    "nota": "Próxima: viernes 8 de enero.",
+    "notaHasta": "2027-01-08",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Noche de tango alternativo de Barlaston",
+    "city": "Stoke-on-Trent",
+    "orden": 5,
+    "frecuencia": "Segundo viernes de cada mes",
+    "horario": "20:00 a 23:30",
+    "venue": "Barlaston Alternative Tango Nights",
+    "direccion": "1 Longton Road, Barlaston, Stoke-on-Trent ST12 9AA",
+    "precio": "£12 en efectivo",
+    "link": "https://www.facebook.com/events/1141231405404053/",
+    "nota": "Próxima: viernes 8 de enero.",
+    "notaHasta": "2027-01-08",
+    "verificado": "2027-01-02"
   }
 ]

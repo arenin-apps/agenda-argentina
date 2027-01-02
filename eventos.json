@@ -3979,6 +3979,19 @@
     "source": "TMDB (streaming Reino Unido)"
   },
   {
+    "title": "The Tango Salon Milonga",
+    "date": "2027-01-03",
+    "dateLabel": "DOMINGO, 3 DE ENERO 2027 - 15:30",
+    "venue": "St Mark's Church Hall, Compton Road SW19",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://www.facebook.com/events/2438174593621089/",
+    "description": "Primera milonga del año en Wimbledon: clase a las 15:30 y baile de 16:30 a 20:00.",
+    "category": "Comunidad",
+    "source": "Facebook"
+  },
+  {
     "title": "Argentine Tango Class in Brighton with Anna & Pablo",
     "type": "unico",
     "date": "2027-01-05",
@@ -4024,6 +4037,19 @@
     "source": "Events List"
   },
   {
+    "title": "Tango Secrets White Milonga",
+    "date": "2027-01-08",
+    "dateLabel": "VIERNES, 8 DE ENERO 2027 - 19:00",
+    "venue": "Dorney Village Hall",
+    "city": "Maidenhead",
+    "region": "Buckinghamshire",
+    "price": "£13",
+    "link": "https://www.facebook.com/events/1165402509702628/",
+    "description": "Milonga de tango con código de vestimenta blanco opcional, de 19:00 a 23:00.",
+    "category": "Comunidad",
+    "source": "Facebook"
+  },
+  {
     "title": "ARGENTINE TANGO FOR ABSOLUTE BEGINNERS",
     "type": "unico",
     "date": "2027-01-09",
@@ -4052,6 +4078,47 @@
     "description": "Curso intensivo de tango argentino y milonga con acceso libre en Cardiff.",
     "category": "Workshops",
     "source": "Events List"
+  },
+  {
+    "title": "The Tango Salon Nuevo Milonga",
+    "date": "2027-01-09",
+    "dateLabel": "SÁBADO, 9 DE ENERO 2027 - 18:30",
+    "venue": "St Mark's Church Hall, Compton Road SW19",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://www.facebook.com/events/1705108481155680/",
+    "description": "Milonga de tango nuevo y alternativo en Wimbledon, sin clase previa.",
+    "category": "Comunidad",
+    "source": "Facebook"
+  },
+  {
+    "title": "Tango Barre: seminario de dos días",
+    "date": "2027-01-09",
+    "dateLabel": "Fechas: del 9 al 10 de enero de 2027",
+    "venue": "The MANOR LDN, Finsbury Park",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://www.facebook.com/events/29814151401519162/",
+    "description": "Seminario de técnica de tango.",
+    "category": "Workshops",
+    "source": "Facebook",
+    "type": "temporada",
+    "endDate": "2027-01-10"
+  },
+  {
+    "title": "Eastbourne Tea Milonga",
+    "date": "2027-01-10",
+    "dateLabel": "DOMINGO, 10 DE ENERO 2027 - 15:30",
+    "venue": "St Saviour's, 85 South Street",
+    "city": "Eastbourne",
+    "region": "East Sussex",
+    "price": "£13",
+    "link": "https://www.facebook.com/events/1548455044007461/",
+    "description": "Milonga de tango de tarde, de 15:30 a 19:00.",
+    "category": "Comunidad",
+    "source": "Facebook"
   },
   {
     "title": "Argentine Tango Course in Burnham | Block 1",
@@ -4099,6 +4166,32 @@
     "source": "Events List"
   },
   {
+    "title": "Bristol Hope Milonga",
+    "date": "2027-01-16",
+    "dateLabel": "SÁBADO, 16 DE ENERO 2027 - 19:00",
+    "venue": "Hope Chapel",
+    "city": "Bristol",
+    "region": "Bristol",
+    "price": "",
+    "link": "https://www.facebook.com/events/2389036368563884/",
+    "description": "Primera milonga de tango del año en Hope Chapel.",
+    "category": "Comunidad",
+    "source": "Facebook"
+  },
+  {
+    "title": "MadCat Winter Wonderland Milonga",
+    "date": "2027-01-17",
+    "dateLabel": "DOMINGO, 17 DE ENERO 2027 - 15:30",
+    "venue": "South Brent Old School Community Centre",
+    "city": "South Brent",
+    "region": "Devon",
+    "price": "",
+    "link": "https://www.facebook.com/events/1487557183508106/",
+    "description": "Milonga de tango de tarde, de 15:30 a 20:00.",
+    "category": "Comunidad",
+    "source": "Facebook"
+  },
+  {
     "title": "Friday Argentine Tango Practica in Notting Hill, London | TangoLife",
     "type": "unico",
     "date": "2027-01-22",
@@ -4127,6 +4220,19 @@
     "description": "Jornada de talleres y practilonga de tango argentino.",
     "category": "Workshops",
     "source": "Events List"
+  },
+  {
+    "title": "Best of Both Worlds: milonga con dos salas",
+    "date": "2027-01-30",
+    "dateLabel": "SÁBADO, 30 DE ENERO 2027 - 15:00",
+    "venue": "Wycliffe Rooms",
+    "city": "Lutterworth",
+    "region": "Leicestershire",
+    "price": "",
+    "link": "https://www.facebook.com/events/1710597650417773/",
+    "description": "Milonga de tango en dos salas, de 15:00 a 23:30. Organiza Tailored Tango.",
+    "category": "Comunidad",
+    "source": "Facebook"
   },
   {
     "title": "Vincent Simone - Tango Passions",
@@ -4159,6 +4265,19 @@
     "source": "Events List"
   },
   {
+    "title": "Tango Cotswold: Año Nuevo chino",
+    "date": "2027-02-06",
+    "dateLabel": "SÁBADO, 6 DE FEBRERO 2027 - 13:00",
+    "venue": "Victoria Hall",
+    "city": "Bourton-on-the-Water",
+    "region": "Gloucestershire",
+    "price": "",
+    "link": "https://www.facebook.com/events/1492263583118299/",
+    "description": "Talleres de tango argentino y milongas, de 13:00 a 23:00.",
+    "category": "Workshops",
+    "source": "Facebook"
+  },
+  {
     "title": "Valentine's Date Experience | Argentine Tango, Bubbles & Chocolate",
     "type": "unico",
     "date": "2027-02-14",
@@ -4187,6 +4306,34 @@
     "description": "Espectáculo de baile con temática de tango argentino protagonizado por Vincent Simone en Lancaster.",
     "category": "Teatro",
     "source": "Events List"
+  },
+  {
+    "title": "Tango178 con Amanda y Adrián Costa",
+    "date": "2027-02-18",
+    "dateLabel": "Fechas: del 18 al 28 de febrero de 2027",
+    "venue": "The New Cross House, 316 New Cross Road",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://www.facebook.com/events/1243792632161967/",
+    "description": "Clases de tango con maestros invitados.",
+    "category": "Workshops",
+    "source": "Facebook",
+    "type": "temporada",
+    "endDate": "2027-02-28"
+  },
+  {
+    "title": "Milonga de té de The Tango Zone",
+    "date": "2027-02-21",
+    "dateLabel": "DOMINGO, 21 DE FEBRERO 2027 - 14:00",
+    "venue": "Marks Tey Parish Hall",
+    "city": "Marks Tey",
+    "region": "Essex",
+    "price": "£10",
+    "link": "https://www.facebook.com/events/961841073476450/",
+    "description": "Tarde de tango de 14:00 a 17:00, con té y café.",
+    "category": "Comunidad",
+    "source": "Facebook"
   },
   {
     "title": "Pop-Up Tango Music Day Glasgow",
@@ -4234,6 +4381,21 @@
     "source": "Events List"
   },
   {
+    "title": "Isle of Wight Tango Weekend",
+    "date": "2027-03-12",
+    "dateLabel": "Fechas: del 12 al 14 de marzo de 2027",
+    "venue": "The Royal Esplanade Hotel, Ryde",
+    "city": "Ryde",
+    "region": "Isle of Wight",
+    "price": "",
+    "link": "https://www.facebook.com/events/1540768457494415/",
+    "description": "Fin de semana de tango con clases y milongas.",
+    "category": "Workshops",
+    "source": "Facebook",
+    "type": "temporada",
+    "endDate": "2027-03-14"
+  },
+  {
     "title": "Vincent Simone – Tango Passions",
     "type": "unico",
     "date": "2027-03-19",
@@ -4247,6 +4409,62 @@
     "description": "Espectáculo centrado en la estética y la música del tango argentino.",
     "category": "Teatro",
     "source": "Events List"
+  },
+  {
+    "title": "Tango Criminoso: show de tango argentino",
+    "date": "2027-03-21",
+    "dateLabel": "DOMINGO, 21 DE MARZO 2027 - 19:30",
+    "venue": "Esher Theatre",
+    "city": "Esher",
+    "region": "Surrey",
+    "price": "",
+    "link": "https://www.facebook.com/events/1127590033214032/",
+    "description": "Espectáculo de tango argentino: una historia de misterio contada bailando.",
+    "category": "Teatro",
+    "source": "Facebook"
+  },
+  {
+    "title": "Oxford Tango Festival",
+    "date": "2027-04-02",
+    "dateLabel": "Fechas: del 2 al 4 de abril de 2027",
+    "venue": "St Columba's Church, 1 Alfred Street",
+    "city": "Oxford",
+    "region": "Oxfordshire",
+    "price": "",
+    "link": "https://www.facebook.com/events/1673308801202863/",
+    "description": "Tres días de talleres y milongas de tango.",
+    "category": "Workshops",
+    "source": "Facebook",
+    "type": "temporada",
+    "endDate": "2027-04-04"
+  },
+  {
+    "title": "Tango Criminoso: show de tango argentino",
+    "date": "2027-04-08",
+    "dateLabel": "JUEVES, 8 DE ABRIL 2027 - 19:30",
+    "venue": "Theatre Royal Winchester",
+    "city": "Winchester",
+    "region": "Hampshire",
+    "price": "",
+    "link": "https://www.facebook.com/events/1618459276752829/",
+    "description": "Espectáculo de tango argentino: una historia de misterio contada bailando.",
+    "category": "Teatro",
+    "source": "Facebook"
+  },
+  {
+    "title": "Tango by the Sea",
+    "date": "2027-04-09",
+    "dateLabel": "Fechas: del 9 al 11 de abril de 2027",
+    "venue": "Orwell Hotel, 174 Hamilton Road",
+    "city": "Felixstowe",
+    "region": "Suffolk",
+    "price": "",
+    "link": "https://www.facebook.com/events/1313229717031889/",
+    "description": "Tres tardes y tres noches de tango.",
+    "category": "Workshops",
+    "source": "Facebook",
+    "type": "temporada",
+    "endDate": "2027-04-11"
   },
   {
     "title": "Los Pibes Chorros y Jarfaiter en Dublin",
@@ -4307,5 +4525,20 @@
     "description": "Concierto del joven artista argentino Milo J en Londres.",
     "category": "Música",
     "source": "Como No"
+  },
+  {
+    "title": "Holistic Tango Retreat",
+    "date": "2027-07-09",
+    "dateLabel": "Fechas: del 9 al 11 de julio de 2027",
+    "venue": "Hartington Village Hall",
+    "city": "Hartington (Peak District)",
+    "region": "Derbyshire",
+    "price": "",
+    "link": "https://www.facebook.com/events/1463495182584323/",
+    "description": "Retiro de tango de fin de semana.",
+    "category": "Workshops",
+    "source": "Facebook",
+    "type": "temporada",
+    "endDate": "2027-07-11"
   }
 ]
