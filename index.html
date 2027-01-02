@@ -76,31 +76,28 @@
         return ca.localeCompare(cb, 'es');
       }
       if (a.fija !== b.fija) return a.fija ? -1 : 1;
-      if (a.fija) return a.orden - b.orden;
+      if (a.fija) return a.orden - b.orden || a.horario.localeCompare(b.horario);
       return String(a.date).localeCompare(String(b.date));
     }
 
+    // Milongas fijas en formato compacto: una fila por cada una, con el día primero.
     function tarjetaFija(m, key) {
       const hoy = new Date().toLocaleDateString('en-CA');
       const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${m.venue}, ${m.direccion}, UK`)}`;
       return (
-        <div key={key} className="border rounded-2xl p-5 sm:p-6 shadow-xl bg-slate-900 border-rose-500/30">
-          <div className="flex flex-col space-y-3">
-            <div>
-              <span className="bg-rose-500/10 text-rose-300 border border-rose-500/20 px-2.5 py-0.5 rounded-md font-bold uppercase tracking-wider text-[10px]">{m.etiqueta || 'Milonga fija'}</span>
-            </div>
-            <h3 className="text-lg font-extrabold text-white leading-snug">
+        <div key={key} className="!mt-2 flex gap-3 rounded-xl border border-slate-800 bg-slate-900 p-3">
+          <div className="w-20 sm:w-28 shrink-0 text-[11px] sm:text-xs font-bold uppercase text-sky-300 font-mono">{m.dia}</div>
+          <div className="min-w-0">
+            <h3 className="text-sm font-bold text-white">
               <a href={m.link} target="_blank" rel="noopener noreferrer" className="hover:underline">{m.title}</a>
+              {m.etiqueta && <span className="ml-2 rounded bg-rose-500/10 px-1.5 py-0.5 text-[10px] font-bold uppercase text-rose-300">{m.etiqueta}</span>}
             </h3>
-            <div className="bg-slate-950/60 p-3 rounded-xl">
-              <p className="text-sm font-bold uppercase tracking-wide text-sky-200 font-mono">{m.frecuencia}</p>
-              <p className="text-xs text-slate-400 mt-1">{m.horario}{m.precio ? ` • ${m.precio}` : ''}</p>
-              {m.nota && (!m.notaHasta || hoy <= m.notaHasta) && <p className="text-xs text-amber-300 mt-1">{m.nota}</p>}
-            </div>
-            <div className="text-sm text-slate-300">
-              <a href={mapa} target="_blank" rel="noopener noreferrer" className="hover:underline text-sky-400 font-bold">{m.venue}</a>
-              <span className="text-slate-500 block text-[11px]">{m.direccion}</span>
-            </div>
+            <p className="text-xs text-slate-400">{m.horario}{m.precio ? ` • ${m.precio}` : ''}</p>
+            <p className="text-xs">
+              <a href={mapa} target="_blank" rel="noopener noreferrer" className="text-sky-400 hover:underline">{m.venue}</a>
+              <span className="text-slate-500"> · {m.direccion}</span>
+            </p>
+            {m.nota && (!m.notaHasta || hoy <= m.notaHasta) && <p className="text-xs text-amber-300">{m.nota}</p>}
           </div>
         </div>
       );
@@ -316,7 +313,7 @@
       const fijasFiltradas = fijas.filter((m) => {
         if (filterCategory !== 'Todos' && !(m.grupos || ['Milongas y prácticas']).includes(filterCategory)) return false;
         const q = searchQuery.trim().toLowerCase();
-        return q === '' || [m.title, m.venue, m.direccion, m.city, ciudadDe(m)].join(' ').toLowerCase().includes(q);
+        return q === '' || [m.title, m.venue, m.direccion, m.city, ciudadDe(m), m.dia].join(' ').toLowerCase().includes(q);
       });
       const listado = [...filteredEvents, ...fijasFiltradas];
 
@@ -363,7 +360,7 @@
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder={MODO_TANGO ? 'Buscar por ciudad o lugar...' : 'Buscar por artista, lugar...'}
+                    placeholder={MODO_TANGO ? 'Buscar por ciudad, lugar o día...' : 'Buscar por artista, lugar...'}
                     className="block w-full pl-9 pr-3 py-2.5 bg-slate-950 border border-slate-800 rounded-xl focus:ring-2 focus:ring-sky-500 focus:border-transparent text-slate-100 placeholder-slate-500 text-sm"
                   />
                 </div>
@@ -394,7 +391,7 @@
               <div className="mt-4 pt-4 border-t border-slate-800/60 flex justify-between items-center text-xs text-slate-400">
                 <span>
                   {MODO_TANGO ? (
-                    <React.Fragment><strong className="text-sky-400">{fijasFiltradas.length}</strong> milongas y clases fijas, y <strong className="text-sky-400">{filteredEvents.length}</strong> fechas próximas</React.Fragment>
+                    <React.Fragment><strong className="text-sky-400">{fijasFiltradas.length}</strong> milongas, prácticas y clases fijas, y <strong className="text-sky-400">{filteredEvents.length}</strong> fechas próximas</React.Fragment>
                   ) : (
                     <React.Fragment>Mostrando <strong className="text-sky-400">{filteredEvents.length}</strong> eventos</React.Fragment>
                   )}

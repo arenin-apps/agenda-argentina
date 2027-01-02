@@ -3,32 +3,31 @@
     "title": "Milonga Maitrī (Tango Amistoso)",
     "city": "Londres",
     "orden": 5,
-    "frecuencia": "Todos los viernes",
     "horario": "21:00 a 00:00",
     "venue": "Herbal Hill",
     "direccion": "10 Herbal Hill, London EC1R 5EG",
     "link": "https://www.tango-amistoso.co.uk/milonga-maitri/",
     "nota": "Vuelve el viernes 8 de enero.",
     "notaHasta": "2027-01-08",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Viernes"
   },
   {
     "title": "Milonga Amistosa (Tango Amistoso)",
     "city": "Londres",
     "orden": 6,
-    "frecuencia": "Todos los sábados",
     "horario": "21:00 a 00:00",
     "venue": "Herbal Hill",
     "direccion": "10 Herbal Hill, London EC1R 5EG",
     "precio": "£15 la milonga, £25 con clase",
     "link": "https://www.tango-amistoso.co.uk/milonga-amistosa/",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Sábado"
   },
   {
     "title": "Social de los sábados (Corrientes Social Club)",
     "city": "Londres",
     "orden": 6.5,
-    "frecuencia": "Dos sábados por mes",
     "horario": "20:30 a 01:00",
     "venue": "Corrientes at Chalk Farm",
     "direccion": "24 Haverstock Hill, London NW3 2BQ",
@@ -36,25 +35,25 @@
     "link": "https://corrientessocialclub.co.uk/tango-classes-london/tango-social-dancing/",
     "nota": "Próximas fechas: 16 y 30 de enero, 13 y 27 de febrero.",
     "notaHasta": "2027-02-27",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "2 sábados al mes"
   },
   {
     "title": "Milonga Simpática (Tango Amistoso)",
     "city": "Londres",
     "orden": 7,
-    "frecuencia": "Todos los domingos",
     "horario": "19:30 a 22:00",
     "venue": "Claremont Project",
     "direccion": "24-27 White Lion Street, London N1 9PD",
     "precio": "£10 la milonga, £25 con clase",
     "link": "https://www.tango-amistoso.co.uk/milonga-simpatica/",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Domingo"
   },
   {
     "title": "Clases y milonga de los lunes (Tango Leeds)",
     "city": "Leeds",
     "orden": 1,
-    "frecuencia": "Todos los lunes",
     "horario": "19:15 a 22:45 (milonga desde las 21:15)",
     "venue": "New Burley Social Club",
     "direccion": "Burley Hill Drive, Leeds LS4 2SZ",
@@ -64,13 +63,13 @@
       "Milongas y prácticas",
       "Clases y talleres"
     ],
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Lunes"
   },
   {
     "title": "Tango Leeds Milonga",
     "city": "Leeds",
     "orden": 5,
-    "frecuencia": "Tercer viernes de cada mes",
     "horario": "20:00 a 00:00",
     "venue": "New Burley Social Club",
     "direccion": "Burley Hill Drive, Leeds LS4 2SZ",
@@ -78,27 +77,27 @@
     "link": "http://www.tangoleeds.co.uk/",
     "nota": "Próxima: viernes 15 de enero.",
     "notaHasta": "2027-01-15",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "3.er viernes"
   },
   {
     "title": "Esquina Afternoon Milonga (Tango West)",
     "city": "Bristol",
     "orden": 7,
-    "frecuencia": "Primer domingo de cada mes (puede variar)",
-    "horario": "14:00 a 18:00",
+    "horario": "14:00 a 18:00 (la fecha puede variar)",
     "venue": "Redland Club",
     "direccion": "Burlington Road, Redland, Bristol BS6 6TN",
     "precio": "£13, preferentemente en efectivo",
     "link": "https://www.tangowest.co.uk/",
     "nota": "Próxima: domingo 3 de enero.",
     "notaHasta": "2027-01-03",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "1.er domingo"
   },
   {
     "title": "Clase y práctica de los miércoles (Corrientes)",
     "city": "Londres",
     "orden": 3,
-    "frecuencia": "Todos los miércoles",
     "horario": "19:00 a 22:30",
     "venue": "Mazenod Social Club",
     "direccion": "Mazenod Avenue, London NW6 4LS",
@@ -108,26 +107,26 @@
       "Clases y talleres"
     ],
     "verificado": "2027-01-02",
-    "etiqueta": "Clase fija"
+    "etiqueta": "Clase fija",
+    "dia": "Miércoles"
   },
   {
     "title": "Negracha Kingston",
     "city": "Londres",
     "orden": 5.5,
-    "frecuencia": "Todos los viernes",
-    "horario": "Consultá el horario con el organizador",
+    "horario": "20:00 a 23:00",
     "venue": "Kingston Workmen's Club",
-    "direccion": "Kingston upon Thames",
+    "direccion": "Kingston upon Thames KT2 6ND",
     "link": "https://www.facebook.com/groups/17860360806",
     "nota": "Vuelve el viernes 8 de enero.",
     "notaHasta": "2027-01-08",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Viernes"
   },
   {
     "title": "Milonga de Tango178",
     "city": "Londres",
     "orden": 7.5,
-    "frecuencia": "Todos los domingos",
     "horario": "Clases desde las 16:30, milonga de 18:30 a 22:30",
     "venue": "The New Cross House",
     "direccion": "316 New Cross Road, London SE14 6AF",
@@ -137,38 +136,36 @@
       "Milongas y prácticas",
       "Clases y talleres"
     ],
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Domingo"
   },
   {
     "title": "Milonga de CamTango",
     "city": "Cambridge",
     "orden": 2,
-    "frecuencia": "Todos los martes",
     "horario": "19:30 a 23:00",
     "venue": "St Paul's Centre",
     "direccion": "Hills Road, Cambridge CB2 1JP",
     "precio": "£12 (£10 sin empleo, £8 estudiantes)",
     "link": "https://www.facebook.com/events/1928516511647602/",
-    "nota": "Anunciada todos los martes hasta enero; confirmá antes de ir.",
-    "notaHasta": "2027-01-31",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Martes"
   },
   {
     "title": "Cambalache Milonga",
     "city": "Sheffield",
     "orden": 6,
-    "frecuencia": "Primer sábado de cada mes",
     "horario": "18:30 a 22:30",
     "venue": "Cambalache",
     "direccion": "2 Bannerdale Road, Sheffield S7 2DL",
     "link": "https://www.facebook.com/events/1681733780165786/",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "1.er sábado"
   },
   {
     "title": "Milonga Meta Fierro (Tango in the Peaks)",
     "city": "Sheffield",
     "orden": 6.5,
-    "frecuencia": "Segundo sábado de cada mes",
     "horario": "18:00 a 23:00",
     "venue": "Croft House",
     "direccion": "29 Garden Street, Sheffield S1",
@@ -178,13 +175,13 @@
       "Milongas y prácticas",
       "Clases y talleres"
     ],
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "2.º sábado"
   },
   {
     "title": "La Boca: clase y milonga",
     "city": "Bournemouth",
     "orden": 6,
-    "frecuencia": "Primer sábado de cada mes",
     "horario": "15:00 a 18:00",
     "venue": "West Cliff Baptist Church",
     "direccion": "Poole Road, Bournemouth BH4 9DX",
@@ -194,36 +191,36 @@
       "Milongas y prácticas",
       "Clases y talleres"
     ],
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "1.er sábado"
   },
   {
     "title": "La Milonga Ideal (Tango Warwick)",
     "city": "Warwick",
     "orden": 5,
-    "frecuencia": "Primer viernes de cada mes (a veces cambia de día y sede)",
-    "horario": "Consultá el horario con el organizador",
+    "horario": "La fecha y la sede pueden variar: consultá",
     "venue": "Warwick Space",
     "direccion": "71 Coten End, Warwick CV34 4NU",
     "link": "https://tangowarwick.org/milongas",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "1.er viernes"
   },
   {
     "title": "Milonga Clásica (Twentyfirstcentury Tango)",
     "city": "Knutsford",
     "orden": 6,
-    "frecuencia": "Segundo sábado de cada mes",
     "horario": "19:00 a 23:00",
     "venue": "High Legh Village Hall",
     "direccion": "West Lane, High Legh, Knutsford WA16 6LR",
     "precio": "£12",
     "link": "https://www.facebook.com/events/1882215833022378/",
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "2.º sábado"
   },
   {
     "title": "Bailemos Milonga",
     "city": "Scunthorpe",
     "orden": 5,
-    "frecuencia": "Una vez por mes",
     "horario": "Clase a las 19:00, milonga hasta las 00:00",
     "venue": "Scawby Village Hall",
     "direccion": "Scawby, Scunthorpe",
@@ -235,13 +232,13 @@
       "Milongas y prácticas",
       "Clases y talleres"
     ],
-    "verificado": "2027-01-02"
+    "verificado": "2027-01-02",
+    "dia": "Un viernes al mes"
   },
   {
     "title": "Noche de tango alternativo de Barlaston",
     "city": "Stoke-on-Trent",
     "orden": 5,
-    "frecuencia": "Segundo viernes de cada mes",
     "horario": "20:00 a 23:30",
     "venue": "Barlaston Alternative Tango Nights",
     "direccion": "1 Longton Road, Barlaston, Stoke-on-Trent ST12 9AA",
@@ -249,6 +246,471 @@
     "link": "https://www.facebook.com/events/1141231405404053/",
     "nota": "Próxima: viernes 8 de enero.",
     "notaHasta": "2027-01-08",
+    "verificado": "2027-01-02",
+    "dia": "2.º viernes"
+  },
+  {
+    "title": "Súmate Mondays",
+    "city": "Londres",
+    "orden": 1,
+    "dia": "Lunes",
+    "horario": "18:00 a 22:00",
+    "venue": "The Duke of Wellington",
+    "direccion": "Marylebone, London W1H 2HQ",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "I Love Mondays",
+    "city": "Londres",
+    "orden": 1,
+    "dia": "Lunes",
+    "horario": "20:00 a 23:00",
+    "venue": "Band Hall, Coram's Fields",
+    "direccion": "London WC1N 1DN",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Secrets",
+    "city": "Maidenhead",
+    "orden": 1,
+    "dia": "Lunes",
+    "horario": "20:30 a 23:00",
+    "venue": "Eton Dorney Village Hall",
+    "direccion": "Dorney SL6 0DS",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Boot Camp",
+    "city": "Brighton",
+    "orden": 1,
+    "dia": "Lunes",
+    "horario": "20:30 a 23:00",
+    "venue": "Ralli Hall",
+    "direccion": "Hove BN3 3TH",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Space RE!",
+    "city": "Londres",
+    "orden": 2,
+    "dia": "Martes",
+    "horario": "20:00 a 00:00",
+    "venue": "The Phoenix",
+    "direccion": "Oxford Circus, London W1G 0PP",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "La Yumba (Tanguito)",
+    "city": "Londres",
+    "orden": 2,
+    "dia": "Martes",
+    "horario": "Clases desde las 19:00, práctica desde las 21:30",
+    "venue": "New Unity Hall",
+    "direccion": "277A Upper Street, London N1 2TZ",
+    "link": "https://tanguito.co.uk/tango-classes/",
+    "precio": "práctica gratis, clases desde £15",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Terra",
+    "city": "Londres",
+    "orden": 3,
+    "dia": "Miércoles",
+    "horario": "19:00 a 23:00",
+    "venue": "Seven Dials Club",
+    "direccion": "Covent Garden, London WC2H 9LA",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tanguería",
+    "city": "Londres",
+    "orden": 3,
+    "dia": "Miércoles",
+    "horario": "19:00 a 23:00",
+    "venue": "Silvia Tango Studio",
+    "direccion": "Angel, London EC1V 1LJ",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Mar de Abrazos",
+    "city": "Hastings",
+    "orden": 3,
+    "dia": "Miércoles",
+    "horario": "20:00 a 23:00",
+    "venue": "White Rock Hotel",
+    "direccion": "Hastings TN34 1JU",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "La Divina",
+    "city": "Londres",
+    "orden": 4,
+    "dia": "Jueves",
+    "horario": "20:30 a 23:15",
+    "venue": "St Paul's Church",
+    "direccion": "Marylebone, London NW1 6NJ",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Dante Tango",
+    "city": "Londres",
+    "orden": 4,
+    "dia": "Jueves",
+    "horario": "20:00 a 00:00",
+    "venue": "41 Uxbridge Road",
+    "direccion": "Shepherd's Bush, London W12 8LH",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Corrientes West Wickham",
+    "city": "Londres",
+    "orden": 4,
+    "dia": "Jueves",
+    "horario": "20:30 a 22:30",
+    "venue": "Wickham Hall",
+    "direccion": "West Wickham BR4 0JX",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Leigh Tango",
+    "city": "Leigh-on-Sea",
+    "orden": 4,
+    "dia": "Jueves",
+    "horario": "21:45 a 23:00",
+    "venue": "St Peter's Church",
+    "direccion": "Leigh-on-Sea SS0 0QF",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Argentine Tango Winchester",
+    "city": "Winchester",
+    "orden": 4,
+    "dia": "Jueves",
+    "horario": "21:00 a 23:00",
+    "venue": "Otterbourne Village Hall",
+    "direccion": "Winchester SO21 2ET",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Queer Tango London",
+    "city": "Londres",
+    "orden": 4.5,
+    "dia": "1.er y 3.er jueves",
+    "horario": "19:30 a 22:00",
+    "venue": "Dragon Hall",
+    "direccion": "Covent Garden, London WC2B 5LT",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "El Boliche (Tango Space)",
+    "city": "Londres",
+    "orden": 5,
+    "dia": "Viernes",
+    "horario": "Clases 19:00 y 20:00, milonga 21:00 a 02:00",
+    "venue": "Dutch Hall",
+    "direccion": "Austin Friars, London EC2N 2HA",
+    "link": "https://londonmilongas.co.uk/events/tango-space-dutch/",
+    "precio": "£20 la milonga (£18 en efectivo), £31 con clase",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "TangoLife",
+    "city": "Londres",
+    "orden": 5,
+    "dia": "Viernes",
+    "horario": "19:00 a 22:00",
+    "venue": "The Tabernacle",
+    "direccion": "Westbourne Park, London W11 2AY",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Oxford Tango Academy",
+    "city": "Oxford",
+    "orden": 5,
+    "dia": "Viernes",
+    "horario": "19:30 a 22:00",
+    "venue": "St Margaret's Institute",
+    "direccion": "Oxford OX2 6TN",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "etiqueta": "Práctica",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Cafe",
+    "city": "Londres",
+    "orden": 6,
+    "dia": "Sábado",
+    "horario": "16:00 a 20:00",
+    "venue": "Fresh Ground",
+    "direccion": "Clapham Junction, London SW11 1EQ",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango E14",
+    "city": "Londres",
+    "orden": 6,
+    "dia": "Sábado",
+    "horario": "14:30 a 17:00",
+    "venue": "St John's Community Centre",
+    "direccion": "Crossharbour, London E14 3NE",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga Connection",
+    "city": "Cambridge",
+    "orden": 6.4,
+    "dia": "2.º y 4.º sábado",
+    "horario": "20:00 a 23:00",
+    "venue": "St Andrew's Hall",
+    "direccion": "Cambridge CB4 1DH",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Los Angelitos (Tanguito)",
+    "city": "Londres",
+    "orden": 7,
+    "dia": "Domingo",
+    "horario": "Clases desde las 14:00, milonga 16:30 a 19:30",
+    "venue": "New Unity Hall",
+    "direccion": "277A Upper Street, London N1 2TZ",
+    "link": "https://tanguito.co.uk/tango-classes/",
+    "precio": "£12 la milonga, clases desde £15",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Etnia",
+    "city": "Londres",
+    "orden": 7,
+    "dia": "Domingo",
+    "horario": "19:00 a 22:45",
+    "venue": "Cecil Sharp House",
+    "direccion": "Camden Town, London NW1 7AY",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango 2 Blues",
+    "city": "Wilmslow",
+    "orden": 6.5,
+    "dia": "1.er sábado",
+    "horario": "19:00 a 22:30",
+    "venue": "Wilmslow United Reformed Church Hall",
+    "direccion": "Wilmslow",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Matiné de Letchworth",
+    "city": "Letchworth",
+    "orden": 7.4,
+    "dia": "1.er y 3.er domingo",
+    "horario": "16:00 a 20:00",
+    "venue": "Jackmans Community Centre",
+    "direccion": "Letchworth Garden City SG6 2NL",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "precio": "£15",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Letchworth Tango Academy",
+    "city": "Letchworth",
+    "orden": 3,
+    "dia": "Miércoles",
+    "horario": "19:30 a 23:00",
+    "venue": "Jackmans Community Centre",
+    "direccion": "Letchworth Garden City SG6 2NL",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "precio": "£15",
+    "etiqueta": "Clase y práctica",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga de Samlesbury",
+    "city": "Preston",
+    "orden": 2,
+    "dia": "Martes",
+    "horario": "19:30 a 22:30",
+    "venue": "Samlesbury War Memorial Hall",
+    "direccion": "Samlesbury, Preston",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Mama Mia Milonga",
+    "city": "Manchester",
+    "orden": 7.5,
+    "dia": "3.er domingo",
+    "horario": "14:00 a 18:15",
+    "venue": "Unitarian Church",
+    "direccion": "Chorlton, Manchester",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga Pasión",
+    "city": "Manchester",
+    "orden": 6.6,
+    "dia": "Un sábado al mes",
+    "horario": "19:00 a 23:00",
+    "venue": "Stretford Public Hall",
+    "direccion": "Stretford, Manchester",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga de Winchester",
+    "city": "Winchester",
+    "orden": 7.5,
+    "dia": "3.er domingo",
+    "horario": "14:00 a 19:00",
+    "venue": "Itchen Abbas & Avington Village Hall",
+    "direccion": "Winchester SO21 1BQ",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga mensual de Windermere",
+    "city": "Windermere",
+    "orden": 7.6,
+    "dia": "4.º domingo",
+    "horario": "13:30 a 17:30",
+    "venue": "The Ladyholme",
+    "direccion": "Windermere",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Shmango",
+    "city": "Borehamwood",
+    "orden": 4,
+    "dia": "Jueves",
+    "horario": "20:00 a 21:00",
+    "venue": "Farriers Hall Community Centre",
+    "direccion": "Borehamwood",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "etiqueta": "Clase",
+    "grupos": [
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Marek Szotkowski Tango",
+    "city": "Windsor",
+    "orden": 2,
+    "dia": "Martes",
+    "horario": "19:00 principiantes, 20:00 a 22:00",
+    "venue": "Clewer Parish Hall",
+    "direccion": "Windsor",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "etiqueta": "Clase",
+    "grupos": [
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Twentyfirstcentury Tango",
+    "city": "Knutsford",
+    "orden": 2,
+    "dia": "Martes",
+    "horario": "19:00 a 21:30",
+    "venue": "High Legh Village Hall",
+    "direccion": "High Legh, Knutsford WA16 6LR",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "etiqueta": "Clase",
+    "grupos": [
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Movement",
+    "city": "Londres",
+    "orden": 2,
+    "dia": "Martes a jueves",
+    "horario": "desde las 19:00 o 20:00 según el día",
+    "venue": "Estudios de Tango Movement",
+    "direccion": "Soho y Barbican, London",
+    "link": "https://tangomovement.com/classes/",
+    "precio": "£25 a £26",
+    "etiqueta": "Clase",
+    "grupos": [
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Casilonga (Tango Movement)",
+    "city": "Londres",
+    "orden": 5.5,
+    "dia": "1.er viernes",
+    "horario": "20:00 a 23:00",
+    "venue": "Templeton House",
+    "direccion": "33-34 Chiswell Street, London EC1Y 4SF",
+    "link": "https://tangomovement.com/practica/",
+    "precio": "£15, con reserva",
+    "etiqueta": "Práctica",
+    "nota": "Próxima: viernes 8 de enero. Pide al menos 10 meses de experiencia.",
+    "notaHasta": "2027-01-08",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Pasitos (Tango Movement)",
+    "city": "Londres",
+    "orden": 5.6,
+    "dia": "Último viernes",
+    "horario": "19:00 a 22:00",
+    "venue": "Templeton House",
+    "direccion": "33-34 Chiswell Street, London EC1Y 4SF",
+    "link": "https://tangomovement.com/practica/",
+    "precio": "£15, con reserva",
+    "etiqueta": "Práctica",
+    "nota": "Para principiantes recientes. Próxima: viernes 29 de enero.",
+    "notaHasta": "2027-01-29",
     "verificado": "2027-01-02"
   }
 ]

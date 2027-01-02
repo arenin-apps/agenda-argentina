@@ -4108,6 +4108,45 @@
     "endDate": "2027-01-10"
   },
   {
+    "title": "Milonga Mariposita",
+    "date": "2027-01-09",
+    "dateLabel": "SÁBADO, 9 DE ENERO 2027 - 19:30",
+    "venue": "St Luke's Hall",
+    "city": "Reading",
+    "region": "Berkshire",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 19:30 a 23:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Milonga Tanto Tango",
+    "date": "2027-01-09",
+    "dateLabel": "SÁBADO, 9 DE ENERO 2027 - 19:30",
+    "venue": "St Saviour's Church Hall",
+    "city": "Eastbourne",
+    "region": "East Sussex",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 19:30 a 23:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Milonga de Faversham Tango Society",
+    "date": "2027-01-09",
+    "dateLabel": "SÁBADO, 9 DE ENERO 2027 - 19:30",
+    "venue": "Boughton under Blean Village Hall",
+    "city": "Faversham",
+    "region": "Kent",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 19:30 a 22:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
     "title": "Eastbourne Tea Milonga",
     "date": "2027-01-10",
     "dateLabel": "DOMINGO, 10 DE ENERO 2027 - 15:30",
@@ -4119,6 +4158,19 @@
     "description": "Milonga de tango de tarde, de 15:30 a 19:00.",
     "category": "Comunidad",
     "source": "Facebook"
+  },
+  {
+    "title": "Milonga Pavadita",
+    "date": "2027-01-10",
+    "dateLabel": "DOMINGO, 10 DE ENERO 2027 - 17:00",
+    "venue": "Hammersmith Club",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 17:00 a 20:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
   },
   {
     "title": "Argentine Tango Course in Burnham | Block 1",
@@ -4134,6 +4186,19 @@
     "description": "Curso de fundamentos y técnica de tango argentino.",
     "category": "Workshops",
     "source": "Events List"
+  },
+  {
+    "title": "Milonga El Chamuyo",
+    "date": "2027-01-11",
+    "dateLabel": "LUNES, 11 DE ENERO 2027 - 20:30",
+    "venue": "Jamboree, King's Cross",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 20:30 a 23:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
   },
   {
     "title": "Argentine Tango Class & Social",
@@ -4166,6 +4231,19 @@
     "source": "Events List"
   },
   {
+    "title": "Milonga Love Tango Kent",
+    "date": "2027-01-15",
+    "dateLabel": "VIERNES, 15 DE ENERO 2027 - 20:00",
+    "venue": "Medway School of Ballroom Dancing",
+    "city": "Tonbridge",
+    "region": "Kent",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 20:00 a 23:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
     "title": "Bristol Hope Milonga",
     "date": "2027-01-16",
     "dateLabel": "SÁBADO, 16 DE ENERO 2027 - 19:00",
@@ -4192,6 +4270,45 @@
     "source": "Facebook"
   },
   {
+    "title": "Milonga Tango Heat",
+    "date": "2027-01-17",
+    "dateLabel": "DOMINGO, 17 DE ENERO 2027 - 15:00",
+    "venue": "Landor pub, Clapham North",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 15:00 a 19:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Milonga Farol",
+    "date": "2027-01-17",
+    "dateLabel": "DOMINGO, 17 DE ENERO 2027 - 16:00",
+    "venue": "Iffley Church Hall",
+    "city": "Oxford",
+    "region": "Oxfordshire",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 16:00 a 20:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Teddington Milonga",
+    "date": "2027-01-17",
+    "dateLabel": "DOMINGO, 17 DE ENERO 2027 - 14:00",
+    "venue": "Teddington Constitutional Club",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "description": "Milonga de tango, de 14:00 a 18:00.",
+    "category": "Comunidad",
+    "source": "Tango Timetable"
+  },
+  {
     "title": "Friday Argentine Tango Practica in Notting Hill, London | TangoLife",
     "type": "unico",
     "date": "2027-01-22",
@@ -4205,6 +4322,32 @@
     "description": "Práctica regular de tango argentino en Notting Hill, Londres.",
     "category": "Workshops",
     "source": "Events List"
+  },
+  {
+    "title": "Milonga de Romsey",
+    "date": "2027-01-22",
+    "dateLabel": "VIERNES, 22 DE ENERO 2027 - 19:30",
+    "venue": "Abbey United Reformed Church Hall",
+    "city": "Southampton",
+    "region": "Hampshire",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, en Romsey, de 19:30 a 22:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Burghfield Milonga",
+    "date": "2027-01-22",
+    "dateLabel": "VIERNES, 22 DE ENERO 2027 - 19:00",
+    "venue": "Burghfield Community Sports Association",
+    "city": "Reading",
+    "region": "Berkshire",
+    "price": "",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "description": "Milonga de tango, de 19:00 a 23:00.",
+    "category": "Comunidad",
+    "source": "Tango Timetable"
   },
   {
     "title": "FREE Argentine Tango in a Day Course: Workshops and Practilonga January",
@@ -4222,6 +4365,45 @@
     "source": "Events List"
   },
   {
+    "title": "Milonga de Tunbridge Wells",
+    "date": "2027-01-24",
+    "dateLabel": "DOMINGO, 24 DE ENERO 2027 - 15:00",
+    "venue": "Langton Green Village Hall",
+    "city": "Tunbridge Wells",
+    "region": "Kent",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 15:00 a 19:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Oxford Milonga",
+    "date": "2027-01-29",
+    "dateLabel": "VIERNES, 29 DE ENERO 2027 - 20:30",
+    "venue": "West Oxford Community Centre",
+    "city": "Oxford",
+    "region": "Oxfordshire",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 20:30 a 23:15.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Milonga Mirada",
+    "date": "2027-01-29",
+    "dateLabel": "VIERNES, 29 DE ENERO 2027 - 19:30",
+    "venue": "All Saints Church Hall, Hale Barns",
+    "city": "Altrincham",
+    "region": "Greater Manchester",
+    "price": "£10",
+    "link": "https://www.tangotimetable.com/events/calendar/by-date/2027/1/",
+    "description": "Milonga de tango, de 19:30 a 23:00.",
+    "category": "Comunidad",
+    "source": "Tango Timetable"
+  },
+  {
     "title": "Best of Both Worlds: milonga con dos salas",
     "date": "2027-01-30",
     "dateLabel": "SÁBADO, 30 DE ENERO 2027 - 15:00",
@@ -4233,6 +4415,58 @@
     "description": "Milonga de tango en dos salas, de 15:00 a 23:30. Organiza Tailored Tango.",
     "category": "Comunidad",
     "source": "Facebook"
+  },
+  {
+    "title": "Milonga Papa Caliente",
+    "date": "2027-01-30",
+    "dateLabel": "SÁBADO, 30 DE ENERO 2027 - 19:30",
+    "venue": "St Laurence Church",
+    "city": "Reading",
+    "region": "Berkshire",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 19:30 a 00:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Milonga Ultima",
+    "date": "2027-01-30",
+    "dateLabel": "SÁBADO, 30 DE ENERO 2027 - 20:00",
+    "venue": "Ralli Hall, Hove",
+    "city": "Brighton",
+    "region": "East Sussex",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 20:00 a 00:30.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Milonga Pavadita",
+    "date": "2027-01-31",
+    "dateLabel": "DOMINGO, 31 DE ENERO 2027 - 17:00",
+    "venue": "Hammersmith Club",
+    "city": "London",
+    "region": "Greater London",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 17:00 a 20:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
+  },
+  {
+    "title": "Moulsford Matinée Milonga",
+    "date": "2027-01-31",
+    "dateLabel": "DOMINGO, 31 DE ENERO 2027 - 15:00",
+    "venue": "Moulsford Pavilion",
+    "city": "Moulsford",
+    "region": "Oxfordshire",
+    "price": "",
+    "link": "https://londonmilongas.co.uk/calendar/",
+    "description": "Milonga de tango, de 15:00 a 18:00.",
+    "category": "Comunidad",
+    "source": "London Milongas"
   },
   {
     "title": "Vincent Simone - Tango Passions",
