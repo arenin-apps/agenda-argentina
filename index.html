@@ -66,7 +66,8 @@
       return /^london$/i.test(c) ? 'Londres' : c;
     }
 
-    // Sección de tango: agrupada por ciudad (Londres primero) y por fecha.
+    // Dentro de cada ciudad van primero las milongas fijas (milongas.json,
+    // cargadas a mano) y después las fechas que trae el rastreador.
     function ordenarPorCiudad(a, b) {
       const ca = ciudadDe(a), cb = ciudadDe(b);
       if (ca !== cb) {
@@ -74,7 +75,35 @@
         if (cb === 'Londres') return 1;
         return ca.localeCompare(cb, 'es');
       }
+      if (a.fija !== b.fija) return a.fija ? -1 : 1;
+      if (a.fija) return a.orden - b.orden;
       return String(a.date).localeCompare(String(b.date));
+    }
+
+    function tarjetaFija(m, key) {
+      const hoy = new Date().toLocaleDateString('en-CA');
+      const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${m.venue}, ${m.direccion}, UK`)}`;
+      return (
+        <div key={key} className="border rounded-2xl p-5 sm:p-6 shadow-xl bg-slate-900 border-rose-500/30">
+          <div className="flex flex-col space-y-3">
+            <div>
+              <span className="bg-rose-500/10 text-rose-300 border border-rose-500/20 px-2.5 py-0.5 rounded-md font-bold uppercase tracking-wider text-[10px]">Milonga fija</span>
+            </div>
+            <h3 className="text-lg font-extrabold text-white leading-snug">
+              <a href={m.link} target="_blank" rel="noopener noreferrer" className="hover:underline">{m.title}</a>
+            </h3>
+            <div className="bg-slate-950/60 p-3 rounded-xl">
+              <p className="text-sm font-bold uppercase tracking-wide text-sky-200 font-mono">{m.frecuencia}</p>
+              <p className="text-xs text-slate-400 mt-1">{m.horario}{m.precio ? ` • ${m.precio}` : ''}</p>
+              {m.nota && (!m.notaHasta || hoy <= m.notaHasta) && <p className="text-xs text-amber-300 mt-1">{m.nota}</p>}
+            </div>
+            <div className="text-sm text-slate-300">
+              <a href={mapa} target="_blank" rel="noopener noreferrer" className="hover:underline text-sky-400 font-bold">{m.venue}</a>
+              <span className="text-slate-500 block text-[11px]">{m.direccion}</span>
+            </div>
+          </div>
+        </div>
+      );
     }
 
     // Convierte una fecha ISO a una etiqueta legible si el evento no
@@ -221,6 +250,16 @@
       const [filterCategory, setFilterCategory] = React.useState('Todos');
       const [searchQuery, setSearchQuery] = React.useState('');
 
+      const [fijas, setFijas] = React.useState([]);
+
+      React.useEffect(() => {
+        if (!MODO_TANGO) return;
+        fetch('./milongas.json', { cache: 'no-store' })
+          .then((res) => (res.ok ? res.json() : []))
+          .then((data) => setFijas(data.map((m) => ({ ...m, fija: true }))))
+          .catch(() => setFijas([]));
+      }, []);
+
       React.useEffect(() => {
         fetch('./eventos.json', { cache: 'no-store' })
           .then((res) => {
@@ -273,6 +312,13 @@
 
         return matchesCategory && matchesSearch;
       });
+
+      const fijasFiltradas = fijas.filter((m) => {
+        if (filterCategory !== 'Todos' && !(m.grupos || ['Milongas y prácticas']).includes(filterCategory)) return false;
+        const q = searchQuery.trim().toLowerCase();
+        return q === '' || [m.title, m.venue, m.direccion, m.city, ciudadDe(m)].join(' ').toLowerCase().includes(q);
+      });
+      const listado = [...filteredEvents, ...fijasFiltradas];
 
       return (
         <div className="min-h-screen bg-slate-950 text-slate-100 font-sans antialiased">
@@ -347,7 +393,11 @@
 
               <div className="mt-4 pt-4 border-t border-slate-800/60 flex justify-between items-center text-xs text-slate-400">
                 <span>
-                  Mostrando <strong className="text-sky-400">{filteredEvents.length}</strong> eventos
+                  {MODO_TANGO ? (
+                    <React.Fragment><strong className="text-sky-400">{fijasFiltradas.length}</strong> milongas fijas y <strong className="text-sky-400">{filteredEvents.length}</strong> fechas próximas</React.Fragment>
+                  ) : (
+                    <React.Fragment>Mostrando <strong className="text-sky-400">{filteredEvents.length}</strong> eventos</React.Fragment>
+                  )}
                 </span>
                 {isLoading && (
                   <span className="flex items-center gap-1.5 text-sky-400">
@@ -365,13 +415,33 @@
             )}
 
             <div className="space-y-4">
-              {!isLoading && !loadError && filteredEvents.length === 0 ? (
+              {MODO_TANGO && (
+                <p className="text-xs text-slate-500">Las milongas fijas se verificaron el 2 de enero de 2027. Confirmá con el organizador antes de ir.</p>
+              )}
+              {!isLoading && !loadError && listado.length === 0 ? (
                 <div className="text-center py-16 bg-slate-900/40 rounded-2xl border border-dashed border-slate-800">
                   <Calendar className="h-10 w-10 text-slate-600 mx-auto mb-3" />
                   <p className="text-slate-400 font-medium">No se encontraron eventos con estos filtros.</p>
                 </div>
               ) : (
-                [...filteredEvents].sort(MODO_TANGO ? ordenarPorCiudad : (a, b) => Number(isStreamingEvt(a)) - Number(isStreamingEvt(b))).map((evt, idx, lista) => {
+                [...listado].sort(MODO_TANGO ? ordenarPorCiudad : (a, b) => Number(isStreamingEvt(a)) - Number(isStreamingEvt(b))).map((evt, idx, lista) => {
+                  const ciudadEvt = ciudadDe(evt);
+                  const titulo = (MODO_TANGO && (idx === 0 || ciudadDe(lista[idx - 1]) !== ciudadEvt)) && (
+                    <h2 className="flex items-center gap-2 pt-4 text-xl font-extrabold text-white">
+                      <MapPin className="h-5 w-5 text-rose-500" />
+                      {ciudadEvt}
+                      <span className="text-sm font-semibold text-slate-500">({lista.filter((e) => ciudadDe(e) === ciudadEvt).length})</span>
+                    </h2>
+                  );
+                  if (evt.fija) {
+                    return (
+                      <React.Fragment key={`fija-${evt.title}`}>
+                        {titulo}
+                        {tarjetaFija(evt)}
+                      </React.Fragment>
+                    );
+                  }
+
                   const venueText = (evt.venue || '').toLowerCase();
                   const cityText = (evt.city || '').toLowerCase();
                   const isVirtual = (evt.category || '').toLowerCase().includes('tv') ||
@@ -470,16 +540,9 @@
 
                   if (!MODO_TANGO) return card;
 
-                  const ciudad = ciudadDe(evt);
                   return (
                     <React.Fragment key={`${evt.title}-${evt.date}-${idx}`}>
-                      {(idx === 0 || ciudadDe(lista[idx - 1]) !== ciudad) && (
-                        <h2 className="flex items-center gap-2 pt-4 text-xl font-extrabold text-white">
-                          <MapPin className="h-5 w-5 text-rose-500" />
-                          {ciudad}
-                          <span className="text-sm font-semibold text-slate-500">({lista.filter((e) => ciudadDe(e) === ciudad).length})</span>
-                        </h2>
-                      )}
+                      {titulo}
                       {card}
                     </React.Fragment>
                   );

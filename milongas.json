@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Milonga Maitrī (Tango Amistoso)",
+    "city": "Londres",
+    "orden": 5,
+    "frecuencia": "Todos los viernes",
+    "horario": "21:00 a 00:00",
+    "venue": "Herbal Hill",
+    "direccion": "10 Herbal Hill, London EC1R 5EG",
+    "link": "https://www.tango-amistoso.co.uk/milonga-maitri/",
+    "nota": "Vuelve el viernes 8 de enero.",
+    "notaHasta": "2027-01-08",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga Amistosa (Tango Amistoso)",
+    "city": "Londres",
+    "orden": 6,
+    "frecuencia": "Todos los sábados",
+    "horario": "21:00 a 00:00",
+    "venue": "Herbal Hill",
+    "direccion": "10 Herbal Hill, London EC1R 5EG",
+    "precio": "£15 la milonga, £25 con clase",
+    "link": "https://www.tango-amistoso.co.uk/milonga-amistosa/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Social de los sábados (Corrientes Social Club)",
+    "city": "Londres",
+    "orden": 6.5,
+    "frecuencia": "Dos sábados por mes",
+    "horario": "20:30 a 01:00",
+    "venue": "Corrientes at Chalk Farm",
+    "direccion": "24 Haverstock Hill, London NW3 2BQ",
+    "precio": "Requiere membresía gratuita",
+    "link": "https://corrientessocialclub.co.uk/tango-classes-london/tango-social-dancing/",
+    "nota": "Próximas fechas: 16 y 30 de enero, 13 y 27 de febrero.",
+    "notaHasta": "2027-02-27",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Milonga Simpática (Tango Amistoso)",
+    "city": "Londres",
+    "orden": 7,
+    "frecuencia": "Todos los domingos",
+    "horario": "19:30 a 22:00",
+    "venue": "Claremont Project",
+    "direccion": "24-27 White Lion Street, London N1 9PD",
+    "precio": "£10 la milonga, £25 con clase",
+    "link": "https://www.tango-amistoso.co.uk/milonga-simpatica/",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Clases y milonga de los lunes (Tango Leeds)",
+    "city": "Leeds",
+    "orden": 1,
+    "frecuencia": "Todos los lunes",
+    "horario": "19:15 a 22:45 (milonga desde las 21:15)",
+    "venue": "New Burley Social Club",
+    "direccion": "Burley Hill Drive, Leeds LS4 2SZ",
+    "precio": "£10 clase y milonga, £8 reducida, £5 solo milonga",
+    "link": "http://www.tangoleeds.co.uk/",
+    "grupos": [
+      "Milongas y prácticas",
+      "Clases y talleres"
+    ],
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Tango Leeds Milonga",
+    "city": "Leeds",
+    "orden": 5,
+    "frecuencia": "Tercer viernes de cada mes",
+    "horario": "20:00 a 00:00",
+    "venue": "New Burley Social Club",
+    "direccion": "Burley Hill Drive, Leeds LS4 2SZ",
+    "precio": "£10",
+    "link": "http://www.tangoleeds.co.uk/",
+    "nota": "Próxima: viernes 15 de enero.",
+    "notaHasta": "2027-01-15",
+    "verificado": "2027-01-02"
+  },
+  {
+    "title": "Esquina Afternoon Milonga (Tango West)",
+    "city": "Bristol",
+    "orden": 7,
+    "frecuencia": "Primer domingo de cada mes (puede variar)",
+    "horario": "14:00 a 18:00",
+    "venue": "Redland Club",
+    "direccion": "Burlington Road, Redland, Bristol BS6 6TN",
+    "precio": "£13, preferentemente en efectivo",
+    "link": "https://www.tangowest.co.uk/",
+    "nota": "Próxima: domingo 3 de enero.",
+    "notaHasta": "2027-01-03",
+    "verificado": "2027-01-02"
+  }
+]
